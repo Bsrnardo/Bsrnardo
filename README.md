@@ -89,8 +89,8 @@ A relational database for La Remise, covering donations, items, sales, repairs, 
 </p>
 
 <p align="center">
-  <a href="https://github.com/Bsrnardo">
-    <img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <a href="https://www.linkedin.com/in/bsrnardo/">
+    <img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/>
   </a>
   <a href="https://github.com/Bsrnardo/course-co">
     <img src="https://img.shields.io/badge/COURSES_COLLABORATIVES-000000?style=for-the-badge&logo=github&logoColor=FF8A1F" alt="Courses Collaboratives"/>
